@@ -1,0 +1,20 @@
+{
+ "source": "The LMFDB (lmfdb.org), tables ec_curvedata and ec_mwbsd, exported from its public database mirror; CC BY-SA 4.0",
+ "conductor_from": 500393,
+ "conductor_max": 299996953,
+ "complete": false,
+ "curves": 759667,
+ "holds": "the curves of conductor 500000 or more that the LMFDB lists: prime conductor up to 300 million, and conductor divisible only by 2, 3, 5, 7",
+ "shards": 506,
+ "hash": "fnv1a32(ainvs joined by commas) mod shards",
+ "row": [
+  "lmfdb_label",
+  "rank",
+  "rank_proven",
+  "analytic_rank",
+  "torsion_structure",
+  "generators",
+  "sha_an",
+  "integral_x"
+ ]
+}
